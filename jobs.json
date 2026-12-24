@@ -3,15 +3,17 @@
  "jobs": {
   "j51536187703": {
    "id": "j51536187703",
-   "title": "弹幕抓取",
+   "title": "2024，这颗星球上发生了什么？ (1P)",
    "mode": "history",
-   "status": "running",
+   "status": "done",
+   "message": "历史弹幕已全部爬完",
+   "stateRun": 51536187703,
    "lastRun": 51536187703,
-   "items": 0,
-   "danmaku": 0,
+   "items": 1,
+   "danmaku": 25542,
    "deleted": 0,
    "createdAt": 1798097342117,
-   "updatedAt": 1798097435314
+   "updatedAt": 1798097561154
   }
  }
 }
